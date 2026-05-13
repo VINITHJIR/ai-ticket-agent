@@ -267,6 +267,14 @@ Repository Layer
 PostgreSQL Database
    ↓
 Structured JSON Response
+
+
+## Running Tests
+
+```bash
+python -m pytest
+
+
 Author
 
 Vinithji Ramudurai
