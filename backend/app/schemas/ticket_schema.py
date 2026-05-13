@@ -10,6 +10,10 @@ class TicketCreate(BaseModel):
     description: Optional[str] = None
 
 
+class TicketUpdateStatus(BaseModel):
+    status: str
+
+
 class TicketResponse(BaseModel):
     id: int
     title: str

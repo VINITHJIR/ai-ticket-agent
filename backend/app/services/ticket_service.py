@@ -23,3 +23,7 @@ class TicketService:
     @staticmethod
     def get_ticket_by_id(db: Session, ticket_id: int):
         return TicketRepository.get_ticket_by_id(db, ticket_id)
+
+    @staticmethod
+    def update_ticket_status(db: Session, ticket_id: int, status: str):
+        return TicketRepository.update_ticket_status(db, ticket_id, status)

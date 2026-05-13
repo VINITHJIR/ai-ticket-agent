@@ -28,3 +28,16 @@ class TicketRepository:
     @staticmethod
     def get_ticket_by_id(db: Session, ticket_id: int):
         return db.query(Ticket).filter(Ticket.id == ticket_id).first()
+
+    @staticmethod
+    def update_ticket_status(db: Session, ticket_id: int, status: str):
+        ticket = db.query(Ticket).filter(Ticket.id == ticket_id).first()
+
+        if not ticket:
+            return None
+
+        ticket.status = status
+        db.commit()
+        db.refresh(ticket)
+
+        return ticket
